@@ -1,17 +1,37 @@
-# fauzanp2_app
+# Tekmob-praktikum2
 
-A new Flutter project.
+Aplikasi Flutter praktikum dengan 2 halaman:
+- `Stateless Page`
+- `Stateful Page`
 
-## Getting Started
+## Deskripsi
 
-This project is a starting point for a Flutter application.
+Aplikasi ini menunjukkan perbedaan antara widget tanpa state (`StatelessWidget`) dan widget dengan state (`StatefulWidget`).
 
-A few resources to get you started if this is your first Flutter project:
+## Struktur Project
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```
+lib/
+├── main.dart
+└── pages/
+    ├── stateless_page.dart
+    └── stateful_page.dart
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Menjalankan
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Laporan dan Dokumentasi
+
+- `LAPORAN_PRAKTIKUM.md`
+- `DOKUMENTASI.md`
+- `ANALISIS_WIDGET.md`
+
+## Kontak
+
+Repository ini dibuat untuk tugas praktikum Flutter.
+
